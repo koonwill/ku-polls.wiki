@@ -16,6 +16,6 @@ Our product has a simple procedure for creating polls, and allows everyone to se
 ## Main Features
 * Visitors can watch a list of polls that currently active.
 * Visitors can see the past polls that have done before with its resulted.
-* Visitors can vote and also edit their votes during the polls period.
+* Visitors can vote and also edit their votes during the polls period (might change can edit to warned popup before submit).
 * Visitors can see the total vote of each question/choice.
 * Visitors can create polls and set time for open/close polls.
