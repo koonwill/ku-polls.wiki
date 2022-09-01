@@ -14,7 +14,8 @@ For the KU community who want to conduct surveys and polls open to the community
 Our product has a simple procedure for creating polls, and allows everyone to see the results of a poll or survey.
 
 ## Main Features
-* Visitors can watch a list of polls that active/ended and its resulted.
+* Visitors can watch a list of polls that currently active.
+* Visitors can see the past polls that have done before with its resulted.
 * Visitors can vote and also edit their votes during the polls period.
 * Visitors can see the total vote of each question/choice.
 * Visitors can create polls and set time for open/close polls.
