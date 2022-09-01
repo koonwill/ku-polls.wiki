@@ -7,6 +7,7 @@ A poll web application that can create the polls and its can set time for open/c
 4. Visitors can create and set time for their polls to open/close.
 5. Visitors can change their vote during the polls period.
 ## Tasks
+[Project Board for Iteration 1](https://github.com/users/koonwill/projects/1)
 
 ## Acceptance Criteria
 ## Retrospective Summary
