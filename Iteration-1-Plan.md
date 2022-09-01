@@ -1,4 +1,10 @@
-## Goal for the iteration
-## Features to implement
-## Milestone, at least one
-## Acceptance Criteria - how to evaluate the result?
+## Goal
+A poll web application that can create the polls and its can set time for open/close the polls. The polls will be visible only in the polls period and visitor can votes and see the total votes for each choice in real time. After visitors submit their votes its will be recorded but if visitor want to change the result can be edit if it on the polls period.
+## Features
+1. Displays a list of polls that active
+2. Visitors can votes their choice and correctly add in total votes.
+3. Show totals vote of each choice.
+4. Visitors can create and set time for their polls to open/close.
+5. Visitors can change their vote during the polls period.
+## Acceptance Criteria
+## Retrospective Summary
