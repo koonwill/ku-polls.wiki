@@ -6,5 +6,7 @@ A poll web application that can create the polls and its can set time for open/c
 3. Show totals vote of each choice.
 4. Visitors can create and set time for their polls to open/close.
 5. Visitors can change their vote during the polls period.
+## Tasks
+
 ## Acceptance Criteria
 ## Retrospective Summary
