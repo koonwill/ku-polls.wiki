@@ -10,4 +10,9 @@ A poll web application that can create the polls and its can set time for open/c
 [Project Board for Iteration 1](https://github.com/users/koonwill/projects/1)
 
 ## Acceptance Criteria
+1. Applications run and show the list of current poll that active.
+2. Visitor can select the question and vote for a choice, and their vote count correctly.
+3. All navigation link works correctly.
+4. Application pass unit test.
+5. Application has some of CSS Style.
 ## Retrospective Summary
