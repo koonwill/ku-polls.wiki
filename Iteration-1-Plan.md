@@ -16,3 +16,4 @@ A poll web application that can create the polls and its can set time for open/c
 4. Application pass unit test.
 5. Application has some of CSS Style.
 ## Retrospective Summary
+To be add
