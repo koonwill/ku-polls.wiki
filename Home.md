@@ -3,6 +3,7 @@ Projects documentation for the KU Polls web application project.
 * [Requirements](https://github.com/koonwill/ku-polls/wiki/Requirements)
 * [Iteration 1 Plan](https://github.com/koonwill/ku-polls/wiki/Iteration-1-Plan)
 * [Iteration 2 Plan](https://github.com/koonwill/ku-polls/wiki/Iteration-2-Plan)
+* [Iteration 3 Plan)(https://github.com/koonwill/ku-polls/wiki/Iteration-3-Plan)
 * [Development Plan](https://github.com/koonwill/ku-polls/wiki/Development-Plan)
 
 
